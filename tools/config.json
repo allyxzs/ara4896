@@ -1,0 +1,33 @@
+{
+ "n": 4896,
+ "name": "Period Costume Organizer",
+ "function": "period costume organizer with cards, collections, records and shared responsibilities",
+ "palette": "#ffd166",
+ "layout": "loom",
+ "port": 48960,
+ "defaults": [
+  34.0,
+  8.5,
+  2.0,
+  10.0
+ ],
+ "result": [
+  25.5,
+  2.55,
+  28.5,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (period costume projects)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M46 22 h28 l6 20 -8 8 10 52 H38 L48 50 l-8 -8 Z\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M46 66 h28 M52 84 h16\" stroke=\"#ffd166\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
